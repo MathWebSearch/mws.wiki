@@ -1,0 +1,1 @@
+MathWebSearch is a complete system capable of crawling, indexing and searching mathematical data. The components are implemented using POSIX-compliant C/C++ and a few third party libraries. The main structure of the system is presented below:
