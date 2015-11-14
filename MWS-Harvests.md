@@ -50,4 +50,4 @@ An example harvest document is provided here:
     <!--More mws:data and mws:expr nodes-->
 </mws:harvest>
 ````
-This specifies that the data contained in the `mws:expr` was extracted from an `m:math` node found in the document [(​http://math.example.org/article123456)] with id e123456.
+This specifies that the data contained in the `mws:expr` was extracted from an `m:math` node found in the document ​http://math.example.org/article123456 with id e123456.
