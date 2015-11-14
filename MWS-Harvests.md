@@ -46,8 +46,6 @@ An example harvest document is provided here:
             <m:infinity/>
         </m:apply>
     </mws:expr>
-    <!--
-        More mws:data and mws:expr nodes
-    -->
+    <!--More mws:data and mws:expr nodes-->
 </mws:harvest>
 </code>
