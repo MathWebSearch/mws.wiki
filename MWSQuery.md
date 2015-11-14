@@ -12,7 +12,7 @@ The children of a `mws:query` are `mws:expr` nodes which contain the actual Math
 
 Here are a few MwsQuery examples:
 
-****xml
+````xml
 <?xml version="1.0" ?>
 <!--
     Query for operators of arity 3, having first 2 parameters equal.
@@ -34,8 +34,8 @@ Here are a few MwsQuery examples:
         </m:apply>
     </mws:expr>
 </mws:query>
-****
-****xml
+````
+````xml
 <?xml version="1.0" ?>
 <!--
     Query for all limits approaching 0.
@@ -63,4 +63,4 @@ Here are a few MwsQuery examples:
         </m:apply>
     </mws:expr>
 </mws:query>
-****
+````
