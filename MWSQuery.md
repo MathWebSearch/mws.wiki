@@ -64,3 +64,25 @@ Here are a few MwsQuery examples:
     </mws:expr>
 </mws:query>
 ````
+````xml
+<?xml version="1.0" ?>
+<!--
+    Query for specific constant (δ_0)
+    -->
+<mws:query
+  xmlns:mws="http://www.mathweb.org/mws/ns"
+  xmlns:m="http://www.w3.org/1998/Math/MathML"
+  limitmin="0"
+  answsize="30"
+  totalreq="yes"
+  output="json"
+  >
+    <mws:expr>
+        <m:apply>
+            <m:csymbol cd="ambiguous">subscript</m:csymbol>
+            <m:ci>δ</m:ci>
+            <m:cn type="integer">0</m:cn>
+        </m:apply>
+    </mws:expr>
+</mws:query>
+````
