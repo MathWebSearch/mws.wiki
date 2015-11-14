@@ -15,7 +15,8 @@ Note that `mws:data` has been introduced in version 2 of the `mws:harvest`, but 
 
 An example harvest document is provided here:
 
-<syntaxhighlight lang="xml">
+<nowiki>
+<code>
 <?xml version="1.0"?>
 <mws:harvest xmlns:mws="http://search.mathweb.org/ns" xmlns:m="http://www.w3.org/1998/Math/MathML">
     <mws:data mws:data_id="foo">
@@ -49,4 +50,5 @@ An example harvest document is provided here:
     </mws:expr>
     <!--More mws:data and mws:expr nodes-->
 </mws:harvest>
-</syntaxhighlight>
+</code>
+</nowiki>
