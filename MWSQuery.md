@@ -9,3 +9,58 @@ The introduced tags are `query`, `expr` and `qvar`, all defined in the mws names
 The children of a `mws:query` are `mws:expr` nodes which contain the actual Math, encoded as ContentMathML. The important addition is that within the ContentMathML, one can freely use `mws:qvar` tags to specify universal variables. Note that the text content of a `mws:qvar` is considered its name and qvars with the same name will match to the same expressions.
 
 The children of a `mws:query` are `mws:expr` nodes which contain the actual Math, encoded as ContentMathML. The important addition is that within the ContentMathML, one can freely use `mws:qvar` tags to specify universal variables. Note that the text content of a `mws:qvar` is considered its name and qvars with the same name will match to the same expressions.
+
+Here are a few MwsQuery examples:
+
+****xml
+<?xml version="1.0" ?>
+<!--
+    Query for operators of arity 3, having first 2 parameters equal.
+    -->
+<mws:query
+  xmlns:mws="http://www.mathweb.org/mws/ns"
+  xmlns:m="http://www.w3.org/1998/Math/MathML"
+  limitmin="0"
+  answsize="30"
+  totalreq="yes"
+  output="json"
+  >
+    <mws:expr>
+        <m:apply>
+            <mws:qvar>op</mws:qvar>
+            <mws:qvar>x</mws:qvar>
+            <mws:qvar>x</mws:qvar>
+            <mws:qvar>y</mws:qvar>
+        </m:apply>
+    </mws:expr>
+</mws:query>
+****
+****xml
+<?xml version="1.0" ?>
+<!--
+    Query for all limits approaching 0.
+    -->
+<mws:query
+  xmlns:mws="http://www.mathweb.org/mws/ns"
+  xmlns:m="http://www.w3.org/1998/Math/MathML"
+  limitmin="0"
+  answsize="30"
+  totalreq="yes"
+  output="json"
+  >
+    <mws:expr>
+        <m:apply>
+            <m:apply>
+                <m:csymbol cd="ambiguous">subscript</m:csymbol>
+                <m:limit/>
+                <m:apply>
+                    <m:ci>→</m:ci>
+                    <mws:qvar>x</mws:qvar>
+                    <m:cn type="integer">0</m:cn>
+                </m:apply>
+            </m:apply>
+            <mws:qvar>y</mws:qvar>
+        </m:apply>
+    </mws:expr>
+</mws:query>
+****
