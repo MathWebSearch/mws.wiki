@@ -16,4 +16,6 @@ The [MathWebSearch System] (https://github.com/KWARC/mws/wiki/SystemDescription)
 * [Sentido ArxivDemo] (http://search.mathweb.org/sentido/) - arXivDemo corpus with the Sentido interface
 * [Excel Search](http://search.mathweb.org/xl/) - Mathematical Search for spreadsheets
 
+In the future, we intend to develop search appliances for various web sites and libraries with content math.
+
 The software is licensed under the ​[GNU General Public License](http://www.gnu.org/copyleft/gpl.html).
