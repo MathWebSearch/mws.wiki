@@ -8,12 +8,12 @@ The [MathWebSearch System](https://github.com/KWARC/mws/wiki/SystemDescription) 
 * a panel-based [WYSIWYG interface](http://search.mathweb.org/) based on Sentido.
 
 ### The MathWebSearch Project 
-[MWS](https://github.com/KWARC/mws/wiki/SystemDescription) is developed by a a distributed team hosted by ​[Jacobs University](http://jacobs-university.de/). The main communication medium of the MathWebSearch project is the ​MWS GitHub Repository and the ​[MWS Developers Mailing List](http://lists.jacobs-university.de/mailman/listinfo/project-mathwebsearch-dev) (`project-MathWebSearch-dev` at `jacobs-university` dot `de`). For all remaining questions, please contact [​Michael Kohlhase] (https://kwarc.info/people/mkohlhase/) (Jacobs University Bremen).
+[MWS](https://github.com/KWARC/mws/wiki/SystemDescription) is developed by a a distributed team hosted by ​[Jacobs University](http://jacobs-university.de/). The main communication medium of the MathWebSearch project is the ​MWS GitHub Repository and the ​[MWS Developers Mailing List](http://lists.jacobs-university.de/mailman/listinfo/project-mathwebsearch-dev) (`project-MathWebSearch-dev` at `jacobs-university` dot `de`). For all remaining questions, please contact [​Michael Kohlhase](https://kwarc.info/people/mkohlhase/) (Jacobs University Bremen).
 
 ### Demos and installations
 
-* [ZBL Search] (http://search.mathweb.org/zbl/) - Zentralblatt Math corpus with LaTeX query interface
-* [Sentido ArxivDemo] (http://search.mathweb.org/sentido/) - arXivDemo corpus with the Sentido interface
+* [ZBL Search](http://search.mathweb.org/zbl/) - Zentralblatt Math corpus with LaTeX query interface
+* [Sentido ArxivDemo](http://search.mathweb.org/sentido/) - arXivDemo corpus with the Sentido interface
 * [Excel Search](http://search.mathweb.org/xl/) - Mathematical Search for spreadsheets
 
 In the future, we intend to develop [search appliances](https://github.com/KWARC/mws/wiki/MathWebSearch-Appliance) for various web sites and libraries with content math.
