@@ -55,7 +55,7 @@ This specifies that the data contained in the `mws:expr` was extracted from an `
 The `mws:data` node can in principle contain any kind of XML Data. 
 However, to be usable within an appliance, and in particular to reconstruct substitutions returned by MathWebSearch, it should correspond to a single document and contain the following data structure:
 
-```
+```xml
 <mws:data mws:data_id="foo">
   <id>foo</id><!-- the full url to the document represented, should be the same as id -->
   <text>Hello world math1</text><!-- the text contained in the document with math substituted by ids -->
