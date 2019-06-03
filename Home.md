@@ -10,7 +10,7 @@ The [MathWebSearch System](https://github.com/KWARC/mws/wiki/SystemDescription) 
 
 ### The MathWebSearch Project 
 
-[MWS](https://github.com/KWARC/mws/wiki/SystemDescription) is developed by a a distributed team hosted by ​[Jacobs University](http://jacobs-university.de/). The main communication medium of the MathWebSearch project is the ​MWS GitHub Repository and the ​[MWS Mailing List](http://lists.informatik.uni-erlangen.de/mailman/listinfo/mathwebsearch). For all remaining questions, please contact [​Michael Kohlhase](https://kwarc.info/people/mkohlhase/) (Friedrich-Alexander Universität, Erlangen-Nürnberg).
+[MWS](https://github.com/KWARC/mws/wiki/SystemDescription) is developed by [KWARC](https://kwarc.info). The main communication medium of the MathWebSearch project is the ​MWS GitHub Repository and the ​[MWS Mailing List](http://lists.informatik.uni-erlangen.de/mailman/listinfo/mathwebsearch). For all remaining questions, please contact [​Michael Kohlhase](https://kwarc.info/people/mkohlhase/) (Friedrich-Alexander Universität, Erlangen-Nürnberg).
 
 ### Demos and installations
 
