@@ -19,7 +19,7 @@ An example harvest document is provided here:
 <?xml version="1.0"?>
 <mws:harvest xmlns:mws="http://search.mathweb.org/ns" xmlns:m="http://www.w3.org/1998/Math/MathML">
     <mws:data mws:data_id="foo">
-       <!-- arbitrary XML data -->
+       <!-- in principal arbitrary XML data -->
     </mws:data>
     <mws:expr url="http://math.example.org/article123456#e123456" mws:data_id="foo">
         <m:apply>
@@ -51,3 +51,17 @@ An example harvest document is provided here:
 </mws:harvest>
 ````
 This specifies that the data contained in the `mws:expr` was extracted from an `m:math` node found in the document ​http://math.example.org/article123456 with id e123456.
+
+The `mws:data` node can in principle contain any kind of XML Data. 
+However, to be usable within an appliance, and in particular to reconstruct substitutions returned by MathWebSearch, it should correspond to a single document and contain the following data structure:
+
+```
+<mws:data mws:data_id="foo">
+  <id>foo</id><!-- the full url to the document represented, should be the same as id -->
+  <text>Hello world math1</text><!-- the text contained in the document with math substituted by ids -->
+
+  <!-- ids of all math elements that have been replaced above -->
+  <math local_id="1"><!-- raw text representing source of the math element --></math>
+  <math local_id="2"><!-- raw text representing source of the math element --></math>
+</mws:data>
+```
