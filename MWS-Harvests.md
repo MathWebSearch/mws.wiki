@@ -65,3 +65,28 @@ However, to be usable within an appliance, and in particular to reconstruct subs
   <math local_id="2"><!-- raw text representing source of the math element --></math>
 </mws:data>
 ```
+
+## Dummy Implementation
+
+Below is some pseudo code to generate a harvest file for some set of MathML formulae contained within a specific url. This implementation requires a document with some MathML (containing both Content and Presentation).
+ 
+- `uuid`: Some (globally) unique identifier for this harvest. Usually a constantly increasing integer. 
+- `id`: Id of the Document in question, usually its' URI
+- `text`: Text contained within the document, with formulae substituted with the string `"math" + id`. Only used for TemaSearch, may be empty otherwise. 
+- `formulae`: Set of formulae within the document. Each have the following properties:
+  - `id`: Id of the formula, unique within the document. 
+  - `math`: HTML-escaped Presentation + Content MathML Representation of the Formula. Usually starts with something along the lines of  &lt;math&gt;. In addition to custom xml namespaces, it may use the "mws" and "m" namespaces. Presentation and Content should be linked with "xref" attributes. 
+  - `cmml`: Content MathML-Node of the math element above. This will be indexed by MathWebSearch. It should *not* be HTML-escaped.
+```xml
+<mws:data id="{uuid}">
+  <id>{id}</id>
+  <text>{text}</text>
+  <metadata></metadata>
+  {% for f in formulae %}
+    <math local_id="{f.id}">{f.math}</math>
+  {% endfor %}
+</mws:data>
+{% for f in formulae %}
+  <mws:expr>{f.cmml}</mws:expr>
+{% endfor %}
+```
