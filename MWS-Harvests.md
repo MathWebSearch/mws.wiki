@@ -78,15 +78,17 @@ Below is some pseudo code to generate a harvest file for some set of MathML form
   - `math`: HTML-escaped Presentation + Content MathML Representation of the Formula. Usually starts with something along the lines of  &lt;math&gt;. In addition to custom xml namespaces, it may use the "mws" and "m" namespaces. Presentation and Content should be linked with "xref" attributes. 
   - `cmml`: Content MathML-Node of the math element above. This will be indexed by MathWebSearch. It should *not* be HTML-escaped.
 ```xml
-<mws:data id="{uuid}">
-  <id>{id}</id>
-  <text>{text}</text>
-  <metadata></metadata>
-  {% for f in formulae %}
+<?xml version="1.0"?>
+<mws:harvest xmlns:mws="http://search.mathweb.org/ns" xmlns:m="http://www.w3.org/1998/Math/MathML">
+  <mws:data id="{uuid}">
+    <id>{id}</id>
+    <text>{text}</text>
+    <metadata></metadata>
+    {% for f in formulae %}
     <math local_id="{f.id}">{f.math}</math>
-  {% endfor %}
-</mws:data>
-{% for f in formulae %}
+    {% endfor %}
+  </mws:data>
+  {% for f in formulae %}
   <mws:expr url="{f.id}" mws:data_id="{uuid}">{f.cmml}</mws:expr>
-{% endfor %}
+  {% endfor %}
 ```
