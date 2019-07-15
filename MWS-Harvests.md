@@ -91,4 +91,5 @@ Below is some pseudo code to generate a harvest file for some set of MathML form
   {% for f in formulae %}
   <mws:expr url="{f.id}" mws:data_id="{uuid}">{f.cmml}</mws:expr>
   {% endfor %}
+</mws:harvest>
 ```
